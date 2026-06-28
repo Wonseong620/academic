@@ -7,9 +7,9 @@
   --accent: #8b1e2d;
   --sage: #b7b7b7;
   --card: rgba(255, 255, 255, .62);
-  --serif: "Newsreader", Georgia, serif;
-  --sans: "DM Sans", Arial, sans-serif;
-  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --serif: "Source Serif 4", Georgia, serif;
+  --sans: "Source Sans 3", Arial, sans-serif;
+  --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
   --max: 1240px;
 }
 
