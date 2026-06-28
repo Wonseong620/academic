@@ -1,0 +1,25 @@
+DR. ALEX MORGAN
+Assistant Professor, School of Information
+Example University
+alex.morgan@example.edu
+
+RESEARCH INTERESTS
+Human-centered artificial intelligence, human-computer interaction,
+responsible machine learning, participatory design
+
+ACADEMIC APPOINTMENTS
+2024–present  Assistant Professor, Example University
+2022–2024    Postdoctoral Fellow, Center for Responsible Computing
+
+EDUCATION
+2022  PhD, Information Science, Northbridge Institute
+2017  MSc, Human-Computer Interaction, Example University
+2015  BSc, Computer Science, State College
+
+SELECTED PUBLICATIONS
+2026  Beyond the Explanation: How People Calibrate Trust Through Interaction
+2025  Whose Feedback Counts? Participation Gaps in Human-in-the-Loop Learning
+2025  Teaching with a Copilot: Expertise, Agency, and the New Classroom
+2024  From Consultation to Co-Ownership: A Framework for Participatory AI
+
+Replace this placeholder file with your real PDF curriculum vitae.

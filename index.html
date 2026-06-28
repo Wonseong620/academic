@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic portfolio of Dr. Alex Morgan, researcher in human-centered artificial intelligence.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Dr. Alex Morgan — Academic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="Alex Morgan, home">
+      <span>AM</span>
+      <strong>Alex Morgan</strong>
+    </a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+        <svg class="sun-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="moon-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="sr-only">Open menu</span>
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Assistant Professor · School of Information</p>
+        <h1 id="hero-title">Building technology that <em>works with people.</em></h1>
+        <p class="hero-intro">I study how humans and intelligent systems learn from one another—and how we can design that relationship to be more transparent, equitable, and useful.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#publications">View publications <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="mailto:alex.morgan@example.edu">alex.morgan@example.edu <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Statistical scatter plot showing a positive relationship with confidence interval">
+        <div class="plot-window">
+          <div class="plot-title">
+            <span>human_ai_collaboration.m</span>
+            <span>□ ×</span>
+          </div>
+          <svg class="scatter-plot" viewBox="0 0 520 390" role="img" aria-labelledby="plot-title plot-desc">
+            <title id="plot-title">Human agency by system transparency</title>
+            <desc id="plot-desc">A scatter plot with a dark red regression line and confidence band.</desc>
+            <g class="plot-grid">
+              <path d="M65 40V330M150 40V330M235 40V330M320 40V330M405 40V330M490 40V330"/>
+              <path d="M65 40H490M65 112H490M65 185H490M65 257H490M65 330H490"/>
+            </g>
+            <path class="confidence-band" d="M65 297 C160 266 218 214 300 170 C375 129 435 102 490 78 L490 125 C425 139 367 163 294 204 C215 250 149 289 65 319Z"/>
+            <path class="regression-line" d="M65 309 C160 276 222 230 300 187 C376 145 435 119 490 99"/>
+            <g class="scatter-points">
+              <circle cx="88" cy="284" r="6"/><circle cx="112" cy="307" r="5"/><circle cx="137" cy="268" r="6"/>
+              <circle cx="171" cy="279" r="5"/><circle cx="194" cy="235" r="6"/><circle cx="219" cy="251" r="5"/>
+              <circle cx="245" cy="207" r="6"/><circle cx="270" cy="229" r="5"/><circle cx="301" cy="176" r="6"/>
+              <circle cx="326" cy="194" r="5"/><circle cx="351" cy="148" r="6"/><circle cx="382" cy="165" r="5"/>
+              <circle cx="407" cy="119" r="6"/><circle cx="435" cy="136" r="5"/><circle cx="466" cy="88" r="6"/>
+            </g>
+            <g class="axis-labels">
+              <text x="58" y="349">0</text><text x="228" y="349">0.5</text><text x="480" y="349">1.0</text>
+              <text x="38" y="334">0</text><text x="27" y="190">0.5</text><text x="27" y="47">1.0</text>
+              <text x="220" y="378">system transparency</text>
+              <text transform="translate(14 235) rotate(-90)">human agency</text>
+            </g>
+          </svg>
+          <div class="plot-legend"><span><i></i>observed</span><span><i></i>95% CI</span><strong>R² = 0.84</strong></div>
+        </div>
+        <div class="model-note">
+          <span>MODEL 01</span>
+          <code>agency ~ transparency + expertise</code>
+          <strong>p &lt; 0.001</strong>
+        </div>
+      </div>
+      <div class="hero-meta reveal">
+        <div><span>Based in</span><strong>Seoul, South Korea</strong></div>
+        <div><span>Currently</span><strong>Open to collaboration</strong></div>
+        <a href="#contact" aria-label="Go to contact section">Let’s talk <span>↓</span></a>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-label reveal"><span>01</span> About</div>
+      <div class="about-grid">
+        <h2 class="reveal">Curious about the space between <em>what technology can do</em> and <em>what it should do.</em></h2>
+        <div class="about-copy reveal">
+          <p>I am an Assistant Professor at Example University, where I lead the <strong>Cooperative Intelligence Lab</strong>. My work sits at the intersection of human-computer interaction, machine learning, and design.</p>
+          <p>Before joining Example University, I completed my PhD at Northbridge Institute and was a postdoctoral fellow at the Center for Responsible Computing.</p>
+          <a class="text-link" href="assets/alex-morgan-cv.txt" download>Download curriculum vitae <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="stats reveal" aria-label="Career highlights">
+        <div><strong>24</strong><span>Peer-reviewed papers</span></div>
+        <div><strong>1.2k</strong><span>Citations</span></div>
+        <div><strong>08</strong><span>Research awards</span></div>
+        <div><strong>11</strong><span>Students mentored</span></div>
+      </div>
+    </section>
+
+    <section class="section research" id="research">
+      <div class="section-heading reveal">
+        <div class="section-label"><span>02</span> Research</div>
+        <p>Three questions guide my current work.</p>
+      </div>
+      <div class="research-list">
+        <article class="research-card reveal">
+          <span class="card-number">01</span>
+          <div>
+            <p class="card-kicker">Understanding</p>
+            <h3>How do people build mental models of AI?</h3>
+            <p>Studying how explanations, interfaces, and prior experience shape trust and decision-making.</p>
+          </div>
+          <div class="card-symbol mini-scatter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </article>
+        <article class="research-card reveal">
+          <span class="card-number">02</span>
+          <div>
+            <p class="card-kicker">Designing</p>
+            <h3>How can AI support—not replace—human expertise?</h3>
+            <p>Creating collaborative systems that amplify judgment in education, healthcare, and creative work.</p>
+          </div>
+          <div class="card-symbol mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </article>
+        <article class="research-card reveal">
+          <span class="card-number">03</span>
+          <div>
+            <p class="card-kicker">Governing</p>
+            <h3>Who gets to shape the systems that shape us?</h3>
+            <p>Developing participatory methods that give communities a meaningful role in technology design.</p>
+          </div>
+          <div class="card-symbol mini-distribution" aria-hidden="true"><i></i></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section publications" id="publications">
+      <div class="section-heading reveal">
+        <div class="section-label"><span>03</span> Selected publications</div>
+        <a class="text-link" href="https://scholar.google.com/" target="_blank" rel="noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="publication-filters reveal" role="group" aria-label="Filter publications">
+        <button class="filter-button active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="hci">HCI</button>
+        <button class="filter-button" type="button" data-filter="ai">AI & ML</button>
+        <button class="filter-button" type="button" data-filter="policy">Policy</button>
+      </div>
+      <div class="publication-list" aria-live="polite">
+        <article class="publication reveal" data-category="hci">
+          <span class="pub-year">2026</span>
+          <div>
+            <p class="pub-venue">CHI 2026 · Best Paper Honorable Mention</p>
+            <h3>Beyond the Explanation: How People Calibrate Trust Through Interaction</h3>
+            <p><strong>Alex Morgan</strong>, Priya Shah, Daniel Kim</p>
+            <div class="pub-links"><a href="#">Paper ↗</a><a href="#">Code ↗</a><a href="#">Talk ↗</a></div>
+          </div>
+        </article>
+        <article class="publication reveal" data-category="ai">
+          <span class="pub-year">2025</span>
+          <div>
+            <p class="pub-venue">ACM FAccT 2025</p>
+            <h3>Whose Feedback Counts? Participation Gaps in Human-in-the-Loop Learning</h3>
+            <p>Leila Hassan, <strong>Alex Morgan</strong>, Minseo Park</p>
+            <div class="pub-links"><a href="#">Paper ↗</a><a href="#">Dataset ↗</a></div>
+          </div>
+        </article>
+        <article class="publication reveal" data-category="hci">
+          <span class="pub-year">2025</span>
+          <div>
+            <p class="pub-venue">CSCW 2025</p>
+            <h3>Teaching with a Copilot: Expertise, Agency, and the New Classroom</h3>
+            <p><strong>Alex Morgan</strong>, Sofia Reyes</p>
+            <div class="pub-links"><a href="#">Paper ↗</a><a href="#">Project ↗</a></div>
+          </div>
+        </article>
+        <article class="publication reveal" data-category="policy">
+          <span class="pub-year">2024</span>
+          <div>
+            <p class="pub-venue">Big Data & Society</p>
+            <h3>From Consultation to Co-Ownership: A Framework for Participatory AI</h3>
+            <p>Nora Williams, <strong>Alex Morgan</strong>, James Okafor</p>
+            <div class="pub-links"><a href="#">Paper ↗</a><a href="#">Toolkit ↗</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section teaching" id="teaching">
+      <div class="section-label reveal"><span>04</span> Teaching & mentoring</div>
+      <div class="teaching-grid">
+        <div class="teaching-intro reveal">
+          <h2>Learning is a <em>shared practice.</em></h2>
+          <p>My courses combine critical theory with hands-on making. Students leave ready to build technology—and to ask better questions about it.</p>
+        </div>
+        <div class="courses reveal">
+          <article>
+            <span>Fall 2026</span>
+            <div><h3>Human-Centered AI</h3><p>Graduate seminar · INFO 674</p></div>
+          </article>
+          <article>
+            <span>Spring 2026</span>
+            <div><h3>Designing Responsible Systems</h3><p>Project studio · INFO 382</p></div>
+          </article>
+          <article>
+            <span>Fall 2025</span>
+            <div><h3>Research Methods in HCI</h3><p>Doctoral seminar · INFO 701</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section news" id="news">
+      <div class="section-heading reveal">
+        <div class="section-label"><span>05</span> Recent notes</div>
+        <p>Updates from the lab and beyond.</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card reveal">
+          <time datetime="2026-05-18">May 18, 2026</time>
+          <h3>Our CHI paper received an Honorable Mention</h3>
+          <p>New work on how trust develops through repeated interaction with AI systems.</p>
+          <a href="#" aria-label="Read more about CHI paper">Read note <span>→</span></a>
+        </article>
+        <article class="news-card reveal">
+          <time datetime="2026-03-02">March 2, 2026</time>
+          <h3>Cooperative Intelligence Lab is recruiting</h3>
+          <p>We are looking for two graduate researchers interested in participatory AI.</p>
+          <a href="#" aria-label="Read more about lab recruitment">Read note <span>→</span></a>
+        </article>
+        <article class="news-card reveal">
+          <time datetime="2025-11-14">November 14, 2025</time>
+          <h3>New public toolkit for community-led AI audits</h3>
+          <p>A practical, open-access resource created with six community organizations.</p>
+          <a href="#" aria-label="Read more about AI audit toolkit">Read note <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow reveal">Collaboration · Students · Speaking</p>
+      <h2 class="reveal">Have a question worth <em>exploring together?</em></h2>
+      <a class="button light reveal" href="mailto:alex.morgan@example.edu">Start a conversation <span>↗</span></a>
+      <div class="contact-orbit" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <div><strong>Alex Morgan</strong><p>Assistant Professor<br>Example University</p></div>
+      <div><span>Elsewhere</span><a href="https://scholar.google.com/" target="_blank" rel="noreferrer">Google Scholar ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+      <div><span>Contact</span><a href="mailto:alex.morgan@example.edu">alex.morgan@example.edu</a><p>Room 412, Information Hall<br>Seoul, South Korea</p></div>
+    </div>
+    <div class="footer-base"><span>© <span id="year">2026</span> Alex Morgan</span><span>Designed with curiosity & care.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
