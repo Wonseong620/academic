@@ -1,16 +1,17 @@
-# Academic Portfolio
+# Wonseong Kim — Academic Portfolio
 
 A responsive, accessible academic portfolio designed for GitHub Pages. It is plain HTML, CSS, and JavaScript, so no build process is required.
 
-## Personalize
+## Profile data
 
-Open `index.html` and replace:
+The site integrates:
 
-- `Alex Morgan`, `AM`, and the example university
-- Email address, location, biography, metrics, research, publications, and courses
-- Placeholder `#` publication/news links
-- Google Scholar, GitHub, and LinkedIn profile URLs
-- `assets/alex-morgan-cv.txt` with your real PDF, then update the CV link
+- Google Scholar publication profile and metrics
+- LinkedIn, ORCID, Hugging Face, GitHub, and arXiv profiles
+- Academic positions, education, selected publications, projects, and teaching
+- Downloadable CV at `assets/wonseong-kim-cv.pdf`
+
+Google Scholar metrics are a dated snapshot and should be refreshed periodically.
 
 ## Publish on GitHub Pages
 
