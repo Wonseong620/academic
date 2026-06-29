@@ -182,7 +182,7 @@ em { color: var(--accent); font-weight: 400; }
 
 .kci-publications { max-width: none; padding-left: max(2rem, calc((100vw - var(--max)) / 2 + 2rem)); padding-right: max(2rem, calc((100vw - var(--max)) / 2 + 2rem)); background: var(--paper-deep); }
 .kci-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-.kci-list li { display: grid; grid-template-columns: 90px minmax(0, 1fr) 92px; gap: 2rem; align-items: center; padding: 1.8rem 0; border-bottom: 1px solid var(--line); }
+.kci-list li { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 2rem; align-items: center; padding: 1.8rem 0; border-bottom: 1px solid var(--line); }
 .kci-index { align-self: start; display: flex; flex-direction: column; color: var(--accent); font-family: var(--mono); font-size: .78rem; }
 .kci-index span { margin-top: .3rem; color: var(--muted); font-size: .58rem; }
 .kci-meta { margin: 0 0 .45rem; color: var(--muted); font-family: var(--mono); font-size: .61rem; letter-spacing: .01em; }
@@ -191,10 +191,6 @@ em { color: var(--accent); font-weight: 400; }
 .kci-content h3 a:hover { color: var(--accent); }
 .kci-content > p:last-child { margin: 0; color: var(--muted); font-size: .76rem; }
 .kci-content > p strong { color: var(--ink); font-weight: 600; }
-.kci-cites { padding: .75rem .5rem; display: flex; flex-direction: column; align-items: center; border: 1px solid var(--line); text-decoration: none; transition: border-color .2s, color .2s; }
-.kci-cites span { color: var(--muted); font-family: var(--mono); font-size: .52rem; text-transform: uppercase; white-space: nowrap; }
-.kci-cites strong { margin-top: .2rem; color: var(--accent); font-family: var(--mono); font-size: 1.25rem; font-weight: 500; }
-.kci-cites:hover { border-color: var(--accent); }
 
 .teaching { max-width: none; padding-left: max(2rem, calc((100vw - var(--max)) / 2 + 2rem)); padding-right: max(2rem, calc((100vw - var(--max)) / 2 + 2rem)); background: var(--ink); color: var(--paper); }
 .teaching .section-label, .teaching-intro p, .courses article > span, .courses p { color: color-mix(in srgb, var(--paper) 62%, transparent); }
@@ -260,8 +256,6 @@ footer { max-width: var(--max); margin: 0 auto; padding: 4rem 2rem 1.5rem; }
   .card-number { padding-top: .3rem; }
   .card-symbol { display: none; }
   .kci-list li { grid-template-columns: 58px minmax(0, 1fr); gap: 1rem; }
-  .kci-cites { grid-column: 2; width: max-content; min-width: 92px; flex-direction: row; gap: .6rem; }
-  .kci-cites strong { margin-top: 0; }
   .news-grid { grid-template-columns: 1fr; }
   .news-card:nth-child(2) { transform: none; }
   .footer-main { grid-template-columns: 1fr 1fr; }
@@ -280,7 +274,6 @@ footer { max-width: var(--max); margin: 0 auto; padding: 4rem 2rem 1.5rem; }
   .kci-list li { grid-template-columns: 1fr; gap: .7rem; }
   .kci-index { flex-direction: row; gap: .7rem; }
   .kci-index span { margin-top: 0; }
-  .kci-cites { grid-column: 1; }
   .courses article { grid-template-columns: 1fr; gap: .6rem; }
   .footer-main { grid-template-columns: 1fr; }
   .footer-main > div:first-child { grid-column: auto; }
