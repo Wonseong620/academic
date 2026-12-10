@@ -1,448 +1,269 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Academic portfolio of Dr. Wonseong Kim, computational social scientist and applied econometrician at IIASA.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Dr. Wonseong Kim — Computational Social Science & Applied Econometrics</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400;500;600&amp;family=Source+Sans+3:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Wonseong Kim",
-      "honorificPrefix": "Dr.",
-      "jobTitle": [
-        "Guest Postdoctoral Research Scholar",
-        "Research Professor"
-      ],
-      "affiliation": [
-        {
-          "@type": "Organization",
-          "name": "International Institute for Applied Systems Analysis"
-        },
-        {
-          "@type": "Organization",
-          "name": "Center for International Area Studies, Hankuk University of Foreign Studies"
-        }
-      ],
-      "email": [
-        "mailto:kimwonseong@iiasa.ac.at",
-        "mailto:wkim@hufs.ac.kr"
-      ],
-      "url": "https://github.com/Wonseong620/profilepage",
-      "sameAs": [
-        "https://scholar.google.co.kr/citations?user=w8y_lxQAAAAJ&hl=en",
-        "https://www.linkedin.com/in/wonseongkim/",
-        "https://orcid.org/0000-0003-1850-471X",
-        "https://huggingface.co/Wonseong",
-        "https://github.com/wonseongkim",
-        "https://arxiv.org/search/?query=wonseong+kim&searchtype=author"
-      ]
-    }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wonseong Kim</title>
+<meta name="description" content="Wonseong Kim, computational economist at Hankuk University of Foreign Studies and IIASA. Research on text as data, central bank communication, narrative risk and food security.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Wonseong Kim","jobTitle":["Research Professor","Guest Postdoctoral Research Scholar"],
+"affiliation":[{"@type":"Organization","name":"Hankuk University of Foreign Studies"},{"@type":"Organization","name":"International Institute for Applied Systems Analysis"}],
+"sameAs":["https://scholar.google.com/citations?user=w8y_lxQAAAAJ","https://orcid.org/0000-0003-1850-471X","https://www.linkedin.com/in/wonseongkim/","https://huggingface.co/Wonseong","https://github.com/wonseongkim"]}
+</script>
+<style>
+/* Layout: sticky top bar, profile sidebar on the left, one reading column on the right. System type, quiet neutrals, one blue accent. */
+:root{--bg:#fbfbfd;--surface:#ffffff;--text:#1d1d1f;--muted:#6e6e73;--line:#d9d9de;--accent:#0066cc;--chip:#f0f0f3;
+--display:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif;
+--body:"SF Pro Text",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0d;--surface:#161618;--text:#f5f5f7;--muted:#a1a1a6;--line:#38383c;--accent:#4aa3ff;--chip:#232326;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0b0d;--surface:#161618;--text:#f5f5f7;--muted:#a1a1a6;--line:#38383c;--accent:#4aa3ff;--chip:#232326;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+section{scroll-margin-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header" id="top">
-    <a class="wordmark" href="#top" aria-label="Wonseong Kim, home">
-      <span>WK</span>
-      <strong>Wonseong Kim</strong>
-    </a>
-    <nav class="desktop-nav" aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#teaching">Teaching</a>
-    </nav>
-    <div class="header-actions">
-      <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
-        <svg class="sun-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
-        <svg class="moon-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
-      </button>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
-        <span class="sr-only">Open menu</span>
-        <span></span><span></span>
-      </button>
-    </div>
-    <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#publications">Publications</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<style>
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
+.bar nav{max-width:1040px;margin:0 auto;padding:0 24px;height:52px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.bar .me{font:600 16px var(--display);color:var(--text);margin-right:auto}
+.bar a{font-size:14px;color:var(--muted)}
+.bar a:hover{color:var(--text);text-decoration:none}
+.wrap{max-width:1040px;margin:0 auto;padding:44px 24px 72px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:64px}
+@media (max-width:780px){.wrap{grid-template-columns:1fr;gap:32px;padding:28px 16px 56px}.bar nav{padding:0 16px;gap:18px}}
+</style>
+<header class="bar">
+  <nav aria-label="Sections">
+    <a class="me" href="#about">Wonseong Kim</a>
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#cv">CV</a>
+    <a href="assets/wonseong-kim-cv.pdf">PDF</a>
+  </nav>
+</header>
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy reveal">
-        <p class="eyebrow">Guest Postdoctoral Research Scholar · IIASA / Research Professor · HUFS-CIAS</p>
-        <h1 id="hero-title">Finding policy signals in <em>words, markets & institutions.</em></h1>
-        <p class="hero-intro">I am a computational social scientist and applied econometrician building AI-powered tools for central bank communication, geopolitical narratives, and quantitative policy analysis.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#publications">View publications <span aria-hidden="true">↘</span></a>
-          <a class="text-link" href="mailto:kimwonseong@iiasa.ac.at">IIASA · kimwonseong@iiasa.ac.at <span aria-hidden="true">↗</span></a>
-          <a class="text-link" href="mailto:wkim@hufs.ac.kr">HUFS · wkim@hufs.ac.kr <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-      <div class="hero-visual reveal" aria-label="Statistical scatter plot showing a positive relationship with confidence interval">
-        <div class="plot-window">
-          <div class="plot-title">
-            <span>policy_signal_model.m</span>
-            <span>□ ×</span>
-          </div>
-          <svg class="scatter-plot" viewBox="0 0 520 390" role="img" aria-labelledby="plot-title plot-desc">
-            <title id="plot-title">Policy signal by corpus coverage</title>
-            <desc id="plot-desc">A statistical scatter plot with a dark red regression line and confidence band.</desc>
-            <g class="plot-grid">
-              <path d="M65 40V330M150 40V330M235 40V330M320 40V330M405 40V330M490 40V330"/>
-              <path d="M65 40H490M65 112H490M65 185H490M65 257H490M65 330H490"/>
-            </g>
-            <path class="confidence-band" d="M65 297 C160 266 218 214 300 170 C375 129 435 102 490 78 L490 125 C425 139 367 163 294 204 C215 250 149 289 65 319Z"/>
-            <path class="regression-line" d="M65 309 C160 276 222 230 300 187 C376 145 435 119 490 99"/>
-            <g class="scatter-points">
-              <circle cx="88" cy="284" r="6"/><circle cx="112" cy="307" r="5"/><circle cx="137" cy="268" r="6"/>
-              <circle cx="171" cy="279" r="5"/><circle cx="194" cy="235" r="6"/><circle cx="219" cy="251" r="5"/>
-              <circle cx="245" cy="207" r="6"/><circle cx="270" cy="229" r="5"/><circle cx="301" cy="176" r="6"/>
-              <circle cx="326" cy="194" r="5"/><circle cx="351" cy="148" r="6"/><circle cx="382" cy="165" r="5"/>
-              <circle cx="407" cy="119" r="6"/><circle cx="435" cy="136" r="5"/><circle cx="466" cy="88" r="6"/>
-            </g>
-            <g class="axis-labels">
-              <text x="58" y="349">0</text><text x="228" y="349">0.5</text><text x="480" y="349">1.0</text>
-              <text x="38" y="334">0</text><text x="27" y="190">0.5</text><text x="27" y="47">1.0</text>
-              <text x="220" y="378">corpus coverage</text>
-              <text transform="translate(14 235) rotate(-90)">signal confidence</text>
-            </g>
-          </svg>
-          <div class="plot-legend"><span><i></i>observed</span><span><i></i>95% CI</span><strong>R² = 0.84</strong></div>
-        </div>
-        <div class="model-note">
-          <span>MODEL 01</span>
-          <code>signal ~ text + market + context</code>
-          <strong>p &lt; 0.001</strong>
-        </div>
-      </div>
-      <div class="hero-meta reveal">
-        <div><span>Based in</span><strong>Laxenburg, Austria</strong></div>
-        <div><span>Also affiliated</span><strong>Research Professor · HUFS-CIAS</strong></div>
-        <a href="#contact" aria-label="Go to contact section">Let’s talk <span>↓</span></a>
-      </div>
-    </section>
+<div class="wrap">
 
-    <section class="section about" id="about">
-      <div class="section-label reveal"><span>01</span> About</div>
-      <div class="about-grid">
-        <h2 class="reveal">Extracting signal from the language of <em>markets, institutions,</em> and <em>policy.</em></h2>
-        <figure class="profile-portrait reveal">
-          <img src="assets/wonseong-kim-profile-balanced.png" alt="Portrait of Dr. Wonseong Kim" width="1091" height="1442" loading="lazy">
-          <figcaption><span>Wonseong Kim</span><span>Computational social scientist</span></figcaption>
-        </figure>
-        <div class="about-copy reveal">
-          <p>I am a Guest Postdoctoral Research Scholar in the ASA Program at the <strong>International Institute for Applied Systems Analysis (IIASA)</strong> and a Research Professor at the Center for International Area Studies, Hankuk University of Foreign Studies (HUFS-CIAS).</p>
-          <p>I earned a PhD in Economics from Korea University, an MSc in Banking & Finance from the University of St Andrews, and previously conducted research at the University of St. Gallen and the Bank of Korea.</p>
-          <a class="text-link" href="assets/wonseong-kim-cv.pdf" download>Download curriculum vitae <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-      <div class="stats reveal" aria-label="Career highlights">
-        <div><strong>114</strong><span>Google Scholar citations</span></div>
-        <div><strong>05</strong><span>h-index</span></div>
-        <div><strong>04</strong><span>i10-index</span></div>
-        <div><strong>09</strong><span>Courses taught · 2024–26</span></div>
-      </div>
-    </section>
+<style>
+.side{position:sticky;top:84px;align-self:start;display:flex;flex-direction:column;gap:18px}
+.mono{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:var(--surface);border:1px solid var(--line);display:block}
+.side h1{font-size:22px;font-weight:600;line-height:1.2}
+.side .role{color:var(--muted);font-size:14px;margin-top:4px}
+.side ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.side li{display:flex;gap:10px;align-items:baseline}
+.side li span{color:var(--muted);min-width:64px}
+.side .where{color:var(--muted);font-size:14px;line-height:1.5}
+@media (max-width:780px){.side{position:static;flex-direction:row;flex-wrap:wrap;align-items:center;gap:16px 20px}.mono{width:88px;height:88px}.side ul,.side .where{flex-basis:100%}}
+</style>
+<aside class="side">
+  <img class="mono" src="assets/wonseong-kim.jpg" alt="Portrait of Wonseong Kim" width="150" height="150">
+  <div>
+    <h1>Wonseong Kim</h1>
+    <div class="role">Computational Economist</div>
+  </div>
+  <div class="where">Seoul, Korea<br>Laxenburg, Austria</div>
+  <ul>
+    <li><span>Email</span><a href="mailto:kimwonseong@iiasa.ac.at">kimwonseong@iiasa.ac.at</a></li>
+    <li><span></span><a href="mailto:wkim@hufs.ac.kr">wkim@hufs.ac.kr</a></li>
+    <li><span>Scholar</span><a href="https://scholar.google.com/citations?user=w8y_lxQAAAAJ">Google Scholar</a></li>
+    <li><span>ORCID</span><a href="https://orcid.org/0000-0003-1850-471X">0000-0003-1850-471X</a></li>
+    <li><span>Code</span><a href="https://github.com/wonseongkim">GitHub</a></li>
+    <li><span>Models</span><a href="https://huggingface.co/Wonseong">Hugging Face</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/wonseongkim/">wonseongkim</a></li>
+    <li><span>CV</span><a href="assets/wonseong-kim-cv.pdf">PDF</a></li>
+  </ul>
+</aside>
 
-    <section class="section research" id="research">
-      <div class="section-heading reveal">
-        <div class="section-label"><span>02</span> Research</div>
-        <p>Three connected research programs guide my work.</p>
-      </div>
-      <div class="research-list">
-        <article class="research-card reveal">
-          <span class="card-number">01</span>
-          <div>
-            <p class="card-kicker">Central banking</p>
-            <h3>How can language models decode monetary policy communication?</h3>
-            <p>Building domain-specific NLP systems to measure sentiment, bounded rationality, and policy signals in central bank texts.</p>
-          </div>
-          <div class="card-symbol mini-scatter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        </article>
-        <article class="research-card reveal">
-          <span class="card-number">02</span>
-          <div>
-            <p class="card-kicker">Geopolitical narratives</p>
-            <h3>How do media narratives reveal emerging economic risk?</h3>
-            <p>Constructing multilingual indicators from news and policy documents to study trade, security, and macro-financial dynamics.</p>
-          </div>
-          <div class="card-symbol mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        </article>
-        <article class="research-card reveal">
-          <span class="card-number">03</span>
-          <div>
-            <p class="card-kicker">Forecasting systems</p>
-            <h3>How can AI improve early warning for food and economic systems?</h3>
-            <p>Combining satellite imagery, climate data, time series, and deep learning to anticipate production and supply volatility.</p>
-          </div>
-          <div class="card-symbol mini-distribution" aria-hidden="true"><i></i></div>
-        </article>
-      </div>
-    </section>
+<main>
 
-    <section class="section publications" id="publications">
-      <div class="section-heading reveal">
-        <div class="section-label"><span>03</span> Selected publications</div>
-        <a class="text-link" href="https://scholar.google.co.kr/citations?user=w8y_lxQAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar · 114 citations <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="publication-filters reveal" role="group" aria-label="Filter publications">
-        <button class="filter-button active" type="button" data-filter="all">All</button>
-        <button class="filter-button" type="button" data-filter="nlp">NLP & AI</button>
-        <button class="filter-button" type="button" data-filter="econometrics">Econometrics</button>
-        <button class="filter-button" type="button" data-filter="policy">Policy</button>
-      </div>
-      <div class="publication-list" aria-live="polite">
-        <article class="publication reveal" data-category="policy">
-          <span class="pub-year">2025</span>
-          <div>
-            <p class="pub-venue">International Area Studies Review · 28(1)</p>
-            <h3>Measurement for Media Sensitive-Trade Nexus: Case for US–China–South Korea Trilateral Relationship</h3>
-            <p><strong>Wonseong Kim</strong> & J. Kim</p>
-            <div class="pub-links"><a href="https://doi.org/10.69473/iasr.2025.28.1.24" target="_blank" rel="noreferrer">DOI ↗</a></div>
-          </div>
-        </article>
-        <article class="publication reveal" data-category="nlp">
-          <span class="pub-year">2024</span>
-          <div>
-            <p class="pub-venue">ACM ICAIF 2024</p>
-            <h3>Is Small Really Beautiful for Central Bank Communication? Evaluating Language Models for Finance</h3>
-            <p><strong>Wonseong Kim</strong> et al.</p>
-            <div class="pub-links"><a href="https://doi.org/10.1145/3677052.3698675" target="_blank" rel="noreferrer">DOI ↗</a></div>
-          </div>
-        </article>
-        <article class="publication reveal" data-category="nlp">
-          <span class="pub-year">2024</span>
-          <div>
-            <p class="pub-venue">International Area Studies Review · 27(1)</p>
-            <h3>Advanced Natural Language Processing Analysis on Cross-Border Media Sentiment from China and South Korea</h3>
-            <p>J. Kim & <strong>Wonseong Kim</strong></p>
-            <div class="pub-links"><a href="https://doi.org/10.69473/iasr.2024.27.1.43" target="_blank" rel="noreferrer">DOI ↗</a></div>
-          </div>
-        </article>
-        <article class="publication reveal" data-category="nlp">
-          <span class="pub-year">2023</span>
-          <div>
-            <p class="pub-venue">ACM ICAIF 2023 · 48 Scholar citations</p>
-            <h3>FinBERT-FOMC: Fine-Tuned FinBERT Model with Sentiment-Focus Method for FOMC Minutes</h3>
-            <p><strong>Wonseong Kim</strong> et al.</p>
-            <div class="pub-links"><a href="https://doi.org/10.1145/3604237.3626843" target="_blank" rel="noreferrer">DOI ↗</a><a href="https://huggingface.co/Wonseong" target="_blank" rel="noreferrer">Models ↗</a></div>
-          </div>
-        </article>
-        <article class="publication reveal" data-category="econometrics">
-          <span class="pub-year">2023</span>
-          <div>
-            <p class="pub-venue">PLOS ONE</p>
-            <h3>The Impact of African Swine Fever News Sentiment on the Korean Meat Market</h3>
-            <p>B. M. Soon & <strong>Wonseong Kim</strong></p>
-            <div class="pub-links"><a href="https://doi.org/10.1371/journal.pone.0286520" target="_blank" rel="noreferrer">DOI ↗</a></div>
-          </div>
-        </article>
-        <article class="publication reveal" data-category="econometrics">
-          <span class="pub-year">2023</span>
-          <div>
-            <p class="pub-venue">Agronomy · 13(5)</p>
-            <h3>Advancing Agricultural Predictions: A Deep Learning Approach to Estimating Bulb Weight</h3>
-            <p><strong>Wonseong Kim</strong> & B. M. Soon</p>
-            <div class="pub-links"><a href="https://doi.org/10.3390/agronomy13051362" target="_blank" rel="noreferrer">DOI ↗</a></div>
-          </div>
-        </article>
-      </div>
-    </section>
+<style>
+main{display:flex;flex-direction:column;gap:64px;min-width:0}
+.lede{font:600 30px/1.2 var(--display);letter-spacing:-.01em;max-width:22em}
+.prose{max-width:66ch;display:flex;flex-direction:column;gap:14px;margin-top:20px}
+.prose p{margin:0}
+.fields{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.fields span{font-size:13px;background:var(--chip);border-radius:999px;padding:5px 12px;color:var(--text)}
+.contact{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;font-size:14px;color:var(--muted)}
+.contact b{display:block;color:var(--text);font-weight:600;margin-bottom:2px}
+@media (max-width:780px){.lede{font-size:24px}}
+</style>
+<section id="about">
+  <h2 class="lede">I build economic indicators from text and test how well language models measure the economy.</h2>
+  <div class="prose">
+    <p>I am a Research Professor at the Center for International Area Studies, Hankuk University of Foreign Studies, and a Guest Postdoctoral Research Scholar in the Advancing Systems Analysis Program at the International Institute for Applied Systems Analysis (IIASA). I received my Ph.D. in Economics from Korea University in 2025.</p>
+    <p>My research combines applied macroeconometrics with natural language processing. I construct news-based measures of risk and sentiment, study how central bank communication shapes expectations, and evaluate large language models as measurement tools for economics. Recent work covers maritime risk and trade, food security, and synthetic survey respondents.</p>
+    <p>I am Principal Investigator of a five-year National Research Foundation of Korea project on media narratives and policy acceptance (2026 to 2031). I also founded <a href="https://lesentinel.com">LeSentinel</a>, which publishes daily framing analysis of global news.</p>
+  </div>
+  <div class="fields" aria-label="Research fields">
+    <span>Computational economics</span><span>Text as data</span><span>Applied macroeconometrics</span><span>Central bank communication</span><span>Narrative and geopolitical risk</span><span>International trade</span><span>Food security</span>
+  </div>
+  <div class="contact">
+    <div><b>IIASA</b>Advancing Systems Analysis Program<br>Schlossplatz 1, A-2361 Laxenburg, Austria</div>
+    <div><b>Hankuk University of Foreign Studies</b>Center for International Area Studies<br>Seoul, Korea</div>
+  </div>
+</section>
 
-    <section class="section kci-publications" id="kci-publications">
-      <div class="section-heading reveal">
-        <div class="section-label"><span>04</span> KCI publications</div>
-        <p>Peer-reviewed articles indexed in the Korea Citation Index.</p>
-      </div>
-      <ol class="kci-list">
-        <li class="reveal">
-          <div class="kci-index">01<span>2025.12</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · 생산성연구: 국제융합학술지 · 39(10) · pp.75–106 · 경영학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003296128" target="_blank" rel="noreferrer">생산성 뉴스심리지수(PNSI) 개발과 제조업 노동생산성에 대한 선행성 분석</a></h3>
-            <p><strong>김원성</strong> · 이준원</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">02<span>2024.09</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · 통상정보연구 · 26(3) · pp.193–213 · 무역학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003127081" target="_blank" rel="noreferrer">How has the Innovation Capacity of the Korean Banking Industry Changed?</a></h3>
-            <p><strong>김원성</strong> · 이종하</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">03<span>2022.04</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · 공공정책연구(구 법정리뷰) · 39(1) · pp.381–400 · 사회과학일반</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002839094" target="_blank" rel="noreferrer">지역의 생산-분배 소득 갭이 민간소비와 주택가격에 미치는 영향</a></h3>
-            <p>이종하 · <strong>김원성</strong></p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">04<span>2025.12</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · 재정정책논집 · 27(4) · pp.147–178 · 경제학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003290161" target="_blank" rel="noreferrer">영아수당 정책이 가구 소비에 미치는 조건부 효과 - 비모수 DML 분석 및 SHAP 분석을 중심으로 -</a></h3>
-            <p>김준성 · <strong>김원성</strong></p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">05<span>2025.05</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · Culture and the World Review 문화와 세계 · 6(1) · pp.119–143 · 기타인문학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003211830" target="_blank" rel="noreferrer">Solomon’s Economic Policy as a Proto-Keynesian Model: State-led Investment and Employment Creation in Ancient Israel</a></h3>
-            <p>정효제 · <strong>김원성</strong></p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">06<span>2025.03</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · International Area Studies Review · 28(1) · pp.24–48 · 지역학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003192433" target="_blank" rel="noreferrer">Measurement for Media Sensitive-Trade Nexus: Case for U.S.-China-South Korea Trilateral Relationship</a></h3>
-            <p><strong>김원성</strong> · 김진형</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">07<span>2025.06</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · 재정정책논집 · 27(2) · pp.71–105 · 경제학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223379" target="_blank" rel="noreferrer">뉴스미디어에서 관찰된 저출산의 원인과 해법: 통계적 검증과 실시간 정책반응</a></h3>
-            <p><strong>김원성</strong> · 손가현</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">08<span>2025.06</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · 기업과혁신연구 · 48(2) · pp.45–59 · 무역학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003213853" target="_blank" rel="noreferrer">미국 민주당·공화당 정권 교체가 한국 주식시장에 미치는 영향</a></h3>
-            <p>노희심 · <strong>김원성</strong></p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">09<span>2026.03</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · 해운물류연구 · 42(1) · pp.151–174 · 해상운송학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003317738" target="_blank" rel="noreferrer">DEA 기반 중국 동북 3성 물류 효율성 분석</a></h3>
-            <p>김현지 · 최수지 · <strong>김원성</strong> 외 1명</p>
-          </div>
-        </li>
-        <li class="reveal">
-          <div class="kci-index">10<span>2022.03</span></div>
-          <div class="kci-content">
-            <p class="kci-meta">KCI 등재 · 농업경제연구 · 63(1) · pp.43–62 · 농업경제학</p>
-            <h3><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002829387" target="_blank" rel="noreferrer">아프리카돼지열병 뉴스감성이 육류 가격에 미치는 영향분석</a></h3>
-            <p>순병민 · <strong>김원성</strong></p>
-          </div>
-        </li>
-      </ol>
-    </section>
+<style>
+.sec-h{font-size:26px;font-weight:600;letter-spacing:-.01em;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.grp{margin-top:30px}
+.grp h3{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.pubs li:last-child{border-bottom:0}
+.yr{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:3px}
+.yr i{display:block;font-style:normal;font-size:11px;letter-spacing:.05em;margin-top:2px}
+.t{font-weight:500;line-height:1.4}
+.o{font-size:14px;color:var(--muted);margin-top:3px}
+.o em{color:var(--text);font-style:italic}
+@media (max-width:560px){.pubs li{grid-template-columns:1fr;gap:2px}.yr i{display:inline;margin-left:8px}}
+</style>
+<section id="research">
+  <h2 class="sec-h">Research</h2>
 
-    <section class="section teaching" id="teaching">
-      <div class="section-label reveal"><span>05</span> Teaching & mentoring</div>
-      <div class="teaching-grid">
-        <div class="teaching-intro reveal">
-          <h2>Full teaching <em>experience.</em></h2>
-          <p>From March 2024 to February 2026, I taught nine graduate courses at Hankuk University of Foreign Studies, spanning economics, international finance, text mining, econometrics, and big-data analysis.</p>
-          <p class="teaching-note">Graduate School of International and Area Studies · HUFS<br>Official teaching record · 2024–2026</p>
-        </div>
-        <div class="courses reveal">
-          <article>
-            <span>Spring 2024</span>
-            <div><h3>Practice on Economics I</h3><p>2 hours per week</p></div>
-          </article>
-          <article>
-            <span>Spring 2024</span>
-            <div><h3>Data Analysis for Empirical Studies in International Finance</h3><p>3 hours per week</p></div>
-          </article>
-          <article>
-            <span>Fall 2024</span>
-            <div><h3>Practice on Economics II</h3><p>2 hours per week</p></div>
-          </article>
-          <article>
-            <span>Fall 2024</span>
-            <div><h3>News Text Mining-Based Trade Data Analysis</h3><p>3 hours per week</p></div>
-          </article>
-          <article>
-            <span>Spring 2025</span>
-            <div><h3>Data Analysis for Empirical Studies in International Finance</h3><p>3 hours per week</p></div>
-          </article>
-          <article>
-            <span>Spring 2025</span>
-            <div><h3>Methodology for Research on Regional Strategy</h3><p>3 hours per week</p></div>
-          </article>
-          <article>
-            <span>Fall 2025</span>
-            <div><h3>Practice on Economics</h3><p>3 hours per week</p></div>
-          </article>
-          <article>
-            <span>Fall 2025</span>
-            <div><h3>Big-Data Analysis for Social Sciences</h3><p>2 hours per week</p></div>
-          </article>
-          <article>
-            <span>Fall 2025</span>
-            <div><h3>Big-Data Analysis for Regional Studies</h3><p>3 hours per week</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
+  <div class="grp">
+    <h3>Journal articles</h3>
+    <ul class="pubs">
+      <li><div class="yr">Forthcoming<i>SCOPUS</i></div><div><div class="t">Qualitative Shock Mapping for Quantitative Production Network Models: Evidence from Iran-Related Hostilities</div><div class="o"><em>Quality &amp; Quantity</em> · <a href="https://doi.org/10.5281/zenodo.21257559">replication package</a></div></div></li>
+      <li><div class="yr">Forthcoming<i>SCOPUS</i></div><div><div class="t">Central Bank Concerns and Bounded-Rational Inflation Expectations</div><div class="o"><em>Data Science in Finance and Economics</em></div></div></li>
+      <li><div class="yr">2026<i>SSCI</i></div><div><div class="t">Beyond Hard Data: Maritime Risk Sentiment and the Asymmetric Response of Container Throughput in Busan Port</div><div class="o"><em>Journal of Korea Trade</em></div></div></li>
+      <li><div class="yr">2025<i>KCI</i></div><div><div class="t">Measurement for the Media-Sensitive Trade Nexus: The Case of the US–China–South Korea Trilateral Relationship</div><div class="o">with J. Kim · <em>International Area Studies Review</em> 28(1), 24–48 · <a href="https://doi.org/10.69473/iasr.2025.28.1.24">doi</a></div></div></li>
+      <li><div class="yr">2024<i>KCI</i></div><div><div class="t">Advanced Natural Language Processing Analysis on Cross-Border Media Sentiment from China and South Korea</div><div class="o">with J. Kim · <em>International Area Studies Review</em> 27(1), 43–56 · <a href="https://doi.org/10.69473/iasr.2024.27.1.43">doi</a></div></div></li>
+      <li><div class="yr">2024<i>KCI</i></div><div><div class="t">How Has the Innovation Capacity of the Korean Banking Industry Changed?</div><div class="o">with J. Lee · <em>International Commerce and Information Review</em> 26(3), 193–213 · <a href="https://doi.org/10.15798/kaici.2024.26.3.193">doi</a></div></div></li>
+      <li><div class="yr">2023<i>SCIE</i></div><div><div class="t">The Impact of African Swine Fever News Sentiment on the Korean Meat Market</div><div class="o">with B. M. Soon · <em>PLOS ONE</em> 18(6), e0286520 · <a href="https://doi.org/10.1371/journal.pone.0286520">doi</a></div></div></li>
+      <li><div class="yr">2023<i>SCIE</i></div><div><div class="t">Advancing Agricultural Predictions: A Deep Learning Approach to Estimating Bulb Weight Using Neural Prophet Model</div><div class="o">with B. M. Soon · <em>Agronomy</em> 13(5), 1362 · <a href="https://doi.org/10.3390/agronomy13051362">doi</a></div></div></li>
+    </ul>
+  </div>
 
-    <section class="section news" id="news">
-      <div class="section-heading reveal">
-        <div class="section-label"><span>06</span> Current work</div>
-        <p>Research programs, models, and milestones.</p>
-      </div>
-      <div class="news-grid">
-        <article class="news-card reveal">
-          <time datetime="2026-03">March 2026 – present</time>
-          <h3>Multilingual policy text analysis at IIASA</h3>
-          <p>Developing text-mining frameworks for policy documents and stakeholder communication in the ASA Program.</p>
-          <a href="https://iiasa.ac.at/" target="_blank" rel="noreferrer" aria-label="Visit IIASA website">IIASA <span>↗</span></a>
-        </article>
-        <article class="news-card reveal">
-          <time datetime="2025-06">2025–2028</time>
-          <h3>AI-based food production forecasting</h3>
-          <p>Integrating satellite imagery, climate data, production statistics, and transformers to develop early-warning indicators.</p>
-          <a href="https://doi.org/10.3390/agronomy13051362" target="_blank" rel="noreferrer" aria-label="Read related agricultural forecasting paper">Related paper <span>↗</span></a>
-        </article>
-        <article class="news-card reveal">
-          <time datetime="2022">Minister’s Award · 2022</time>
-          <h3>National recognition for agricultural deep learning</h3>
-          <p>Awarded by Korea’s Ministry of Agriculture, Food and Rural Affairs for innovation in food production forecasting.</p>
-          <a href="https://huggingface.co/Wonseong" target="_blank" rel="noreferrer" aria-label="View Wonseong Kim models on Hugging Face">View models <span>↗</span></a>
-        </article>
-      </div>
-    </section>
+  <div class="grp">
+    <h3>Conference proceedings</h3>
+    <ul class="pubs">
+      <li><div class="yr">Forthcoming<i>SCOPUS</i></div><div><div class="t">A DISARM-Informed LLM Framework for Narrative-Based Monitoring of Disinformation-Driven Geopolitical Risks</div><div class="o"><em>WorldS4 2026</em>, Lecture Notes in Networks and Systems, Springer</div></div></li>
+      <li><div class="yr">Forthcoming<i>SCOPUS</i></div><div><div class="t">Tracking Real-Time Economic Risk Narratives of Conflict: A Multilingual Media Lead-Lag Approach</div><div class="o"><em>Economics of Conflict in the MENA Region</em></div></div></li>
+      <li><div class="yr">2024</div><div><div class="t">Is Small Really Beautiful for Central Bank Communication? Evaluating Language Models for Finance: Llama-3-70b, GPT-4, FinBERT-FOMC, FinBERT, and VADER</div><div class="o">with J. Spörer, C. L. Lee and S. Handschuh · <em>ACM ICAIF '24</em>, 626–633 · <a href="https://doi.org/10.1145/3677052.3698675">doi</a></div></div></li>
+      <li><div class="yr">2023</div><div><div class="t">FinBERT-FOMC: Fine-Tuned FinBERT Model with Sentiment Focus Method for Enhancing Sentiment Analysis of FOMC Minutes</div><div class="o">with S. Gössi, Z. Chen, B. Bermeitinger and S. Handschuh · <em>ACM ICAIF '23</em>, 357–364 · <a href="https://doi.org/10.1145/3604237.3626843">doi</a> · <a href="https://huggingface.co/Wonseong">model</a></div></div></li>
+    </ul>
+  </div>
 
-    <section class="contact" id="contact">
-      <p class="eyebrow reveal">Research · Collaboration · Policy applications</p>
-      <h2 class="reveal">Have a problem worth <em>modeling together?</em></h2>
-      <a class="button light reveal" href="mailto:kimwonseong@iiasa.ac.at">Start a conversation <span>↗</span></a>
-      <div class="contact-orbit" aria-hidden="true"></div>
-    </section>
-  </main>
+  <div class="grp">
+    <h3>Articles in Korean journals</h3>
+    <ul class="pubs">
+      <li><div class="yr">2026<i>KCI</i></div><div><div class="t">Diffusion Structure and Public Acceptance of Policy Communication</div><div class="o"><em>재정정책논집</em> · in Korean</div></div></li>
+      <li><div class="yr">2026<i>KCI</i></div><div><div class="t">Early Prediction of Garlic and Onion Bulb Weight Using Field-Measured Growth Data</div><div class="o"><em>농업경영·정책연구</em> · in Korean</div></div></li>
+      <li><div class="yr">2026<i>KCI</i></div><div><div class="t" lang="ko">DEA 기반 중국 동북 3성 물류 효율성 분석</div><div class="o"><span lang="ko">김현지 · 최수지 · 김원성 외 1명</span> · <em lang="ko">해운물류연구</em> 42(1), 151–174 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003317738">KCI</a></div></div></li>
+      <li><div class="yr">2025<i>KCI</i></div><div><div class="t" lang="ko">생산성 뉴스심리지수(PNSI) 개발과 제조업 노동생산성에 대한 선행성 분석</div><div class="o"><span lang="ko">김원성 · 이준원</span> · <em lang="ko">생산성연구: 국제융합학술지</em> 39(10), 75–106 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003296128">KCI</a></div></div></li>
+      <li><div class="yr">2025<i>KCI</i></div><div><div class="t" lang="ko">영아수당 정책이 가구 소비에 미치는 조건부 효과 - 비모수 DML 분석 및 SHAP 분석을 중심으로 -</div><div class="o"><span lang="ko">김준성 · 김원성</span> · <em lang="ko">재정정책논집</em> 27(4), 147–178 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003290161">KCI</a></div></div></li>
+      <li><div class="yr">2025<i>KCI</i></div><div><div class="t" lang="ko">뉴스미디어에서 관찰된 저출산의 원인과 해법: 통계적 검증과 실시간 정책반응</div><div class="o"><span lang="ko">김원성 · 손가현</span> · <em lang="ko">재정정책논집</em> 27(2), 71–105 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223379">KCI</a></div></div></li>
+      <li><div class="yr">2025<i>KCI</i></div><div><div class="t" lang="ko">미국 민주당·공화당 정권 교체가 한국 주식시장에 미치는 영향</div><div class="o"><span lang="ko">노희심 · 김원성</span> · <em lang="ko">기업과혁신연구</em> 48(2), 45–59 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003213853">KCI</a></div></div></li>
+      <li><div class="yr">2025<i>KCI</i></div><div><div class="t" lang="ko">Solomon’s Economic Policy as a Proto-Keynesian Model: State-led Investment and Employment Creation in Ancient Israel</div><div class="o"><span lang="ko">정효제 · 김원성</span> · <em lang="ko">Culture and the World Review 문화와 세계</em> 6(1), 119–143 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003211830">KCI</a></div></div></li>
+      <li><div class="yr">2022<i>KCI</i></div><div><div class="t" lang="ko">지역의 생산-분배 소득 갭이 민간소비와 주택가격에 미치는 영향</div><div class="o"><span lang="ko">이종하 · 김원성</span> · <em lang="ko">공공정책연구(구 법정리뷰)</em> 39(1), 381–400 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002839094">KCI</a></div></div></li>
+      <li><div class="yr">2022<i>KCI</i></div><div><div class="t" lang="ko">아프리카돼지열병 뉴스감성이 육류 가격에 미치는 영향분석</div><div class="o"><span lang="ko">순병민 · 김원성</span> · <em lang="ko">농업경제연구</em> 63(1), 43–62 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002829387">KCI</a></div></div></li>
+    </ul>
+  </div>
 
-  <footer>
-    <div class="footer-main">
-      <div><strong>Wonseong Kim</strong><p>Guest Postdoctoral Research Scholar · IIASA<br>Research Professor · HUFS-CIAS</p></div>
-      <div><span>Profiles</span><a href="https://scholar.google.co.kr/citations?user=w8y_lxQAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar ↗</a><a href="https://www.linkedin.com/in/wonseongkim/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://orcid.org/0000-0003-1850-471X" target="_blank" rel="noreferrer">ORCID ↗</a><a href="https://huggingface.co/Wonseong" target="_blank" rel="noreferrer">Hugging Face ↗</a><a href="https://github.com/wonseongkim" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-      <div><span>Contact</span><a href="mailto:kimwonseong@iiasa.ac.at">kimwonseong@iiasa.ac.at</a><p>IIASA · Schlossplatz 1<br>A-2361 Laxenburg, Austria</p><a href="mailto:wkim@hufs.ac.kr">wkim@hufs.ac.kr</a><p>HUFS-CIAS · 107, Imun-ro, Dongdaemun-gu<br>Seoul 02450, Republic of Korea</p></div>
-    </div>
-    <div class="footer-base"><span>© <span id="year">2026</span> Wonseong Kim</span><span>Scholar metrics checked June 2026.</span><a href="#top">Back to top ↑</a></div>
-  </footer>
+  <div class="grp">
+    <h3>Working papers</h3>
+    <ul class="pubs">
+      <li><div class="yr">2026</div><div><div class="t">Evidence-Grounded Persona Synthesis: A Framework for Abstaining Synthetic Survey Respondents Using Large Language Models</div><div class="o">Earlier version on <a href="https://doi.org/10.2139/ssrn.7269198">SSRN</a></div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">The Alarm and the Anchor: An Experimental Decomposition of Central Bank Communication</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Modeling the Reader: Simulated Interpretive Perspectives on FOMC Minutes and the Inflation Risk Premium</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Economic Aspect Scores in FOMC Minutes and Treasury Yield Changes</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Online Financial Information and Bounded Rationality</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Measuring Asymmetric Influence in Korea–China Relations: The Korean Index of Chinese Influence (KICI) and a Multi-Layer Framework</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Structuring Causal Claims in News for Auditable Index Construction</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Macroeconomic Scenario Adjustments for Synthetic Respondents: A European Social Survey Case Study</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Seeing Food Security Differently across Languages and Countries</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Fine-Tuning a Local Language Model for Cross-Sector Classification of Korean News in Food Security Research</div></div></li>
+      <li><div class="yr">2026</div><div><div class="t">Orchard Maturity and Productive Capacity in Korean Grape Production Forecasting</div></div></li>
+      <li><div class="yr">2025</div><div><div class="t">DisSim-FinBERT: Text Simplification for Core Message Extraction in Complex Financial Texts</div><div class="o">with C. Niklaus, C. L. Lee and S. Handschuh · <a href="https://arxiv.org/abs/2501.04959">arXiv:2501.04959</a></div></div></li>
+      <li><div class="yr">2023</div><div><div class="t">Analyzing FOMC Minutes: Accuracy and Constraints of Language Models</div><div class="o">with J. F. Spörer and S. Handschuh · <a href="https://arxiv.org/abs/2304.10164">arXiv:2304.10164</a></div></div></li>
+      <li><div class="yr">2023</div><div><div class="t">Words That Matter: The Impact of Negative Words on News Sentiment and Stock Market Index</div><div class="o"><a href="https://arxiv.org/abs/2304.00468">arXiv:2304.00468</a></div></div></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.rows li:last-child{border-bottom:0}
+.rows .yr{padding-top:2px}
+.rows b{font-weight:600}
+.rows small{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.foot{margin-top:8px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media (max-width:560px){.rows li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section id="cv">
+  <h2 class="sec-h">Curriculum vitae</h2>
+  <p class="o" style="margin:12px 0 0">Full version: <a href="assets/wonseong-kim-cv.pdf">wonseong-kim-cv.pdf</a></p>
+
+  <div class="grp">
+    <h3>Employment</h3>
+    <ul class="rows">
+      <li><div class="yr">2026–present</div><div><b>International Institute for Applied Systems Analysis (IIASA)</b>, Laxenburg, Austria<small>Guest Postdoctoral Research Scholar, Advancing Systems Analysis Program</small></div></li>
+      <li><div class="yr">2026–present</div><div><b>Hankuk University of Foreign Studies</b>, Seoul, Korea<small>Research Professor, Center for International Area Studies. NRF Humanities and Social Sciences Research Professor, Type A (2026–2031)</small></div></li>
+      <li><div class="yr">2024–2026</div><div><b>Hankuk University of Foreign Studies</b>, Seoul, Korea<small>Lecturer, undergraduate programs and Graduate School of International and Area Studies</small></div></li>
+      <li><div class="yr">2022–2023</div><div><b>University of St. Gallen</b>, Switzerland<small>Visiting Research Fellow, hosted by Prof. Siegfried Handschuh. South Korean–Swiss Young Researchers' Exchange Programme</small></div></li>
+      <li><div class="yr">2021–2022</div><div><b>Bank of Korea</b>, Seoul, Korea<small>Research Assistant. DSGE modelling of monetary policy for the Kyrgyz Republic; central-banker training workshops</small></div></li>
+    </ul>
+  </div>
+
+  <div class="grp">
+    <h3>Education</h3>
+    <ul class="rows">
+      <li><div class="yr">2025</div><div><b>Ph.D. in Economics</b>, Korea University<small>Department of Economics and Statistics; Applied Macroeconometrics. Dissertation: “Essays on Central Bank Communication and Bounded Rationality”</small></div></li>
+      <li><div class="yr">2019</div><div><b>M.Sc. in Banking and Finance</b>, University of St Andrews, United Kingdom</div></li>
+      <li><div class="yr">2012</div><div><b>B.A. in Economics</b>, Korea University</div></li>
+    </ul>
+  </div>
+
+  <div class="grp">
+    <h3>Research grants</h3>
+    <ul class="rows">
+      <li><div class="yr">2026–2031</div><div>Dynamic Formation of Policy Acceptance through Media Narratives and Its Economic Spillovers<small><b>Principal Investigator</b> · National Research Foundation of Korea (NRF), Research Professor Program Type A</small></div></li>
+      <li><div class="yr">2026</div><div>Food Security Strategies for Polycrisis<small><b>Researcher</b> · NRF, Global Humanities and Social Sciences Convergence Research Programme</small></div></li>
+      <li><div class="yr">2025–2028</div><div>Development of an AI-Based Food Production Forecasting Model<small><b>Co-Investigator</b> · NRF, Joint Research Support Program (PI: B. M. Soon, Chungnam National University)</small></div></li>
+      <li><div class="yr">2024–2025</div><div>Development of a National Security Index through Text Data Processing and Standardization<small><b>Principal Investigator</b> · NRF, Research Professor Program Type B</small></div></li>
+      <li><div class="yr">2023</div><div>Agricultural Food-Resource R&amp;D Strategy Knowledge Map<small><b>Researcher</b> · Rural Development Administration, Korea</small></div></li>
+      <li><div class="yr">2022–2023</div><div>Natural Language Processing and Cluster Analysis for Development of News Sentiment Index<small><b>Principal Investigator</b> · ETH Zurich Leading House Asia / Swiss SERI, Young Researchers' Exchange Programme; hosted by University of St. Gallen</small></div></li>
+    </ul>
+  </div>
+
+  <div class="grp">
+    <h3>Honors</h3>
+    <ul class="rows">
+      <li><div class="yr">2022</div><div><b>Minister's Award (Grand Prize)</b>, Ministry of Agriculture, Food and Rural Affairs, Republic of Korea<small>2nd Agricultural Outlook Paper Competition, for deep-learning prediction of garlic and onion bulb weight</small></div></li>
+      <li><div class="yr">2022</div><div>Fellow, South Korean–Swiss Young Researchers' Exchange Programme, ETH Zurich Leading House Asia</div></li>
+      <li><div class="yr">2022</div><div>Vice-President Scholarship, Korea University</div></li>
+      <li><div class="yr">2020–2024</div><div>Research Scholarship, Korea University</div></li>
+    </ul>
+  </div>
+
+  <div class="grp">
+    <h3>Teaching</h3>
+    <ul class="rows">
+      <li><div class="yr">Graduate</div><div>Methodology for Regional Strategy Research I: Econometric Analysis<br>Big-Data Analysis for Social Sciences (taught in English)<br>Big-Data Analysis for Regional Studies<small>Hankuk University of Foreign Studies, 2025</small></div></li>
+      <li><div class="yr">Undergraduate</div><div>Data Analysis for International Finance and Trade<br>International Trade Trend Analysis Using News Data<br>Practice on Economics I, II<small>Hankuk University of Foreign Studies, 2024–2025</small></div></li>
+    </ul>
+  </div>
+
+  <div class="grp">
+    <h3>Skills and languages</h3>
+    <ul class="rows">
+      <li><div class="yr">Programming</div><div>Python (PyTorch, Hugging Face, scikit-learn, LangChain), R, MATLAB/Dynare, Stata, EViews, SQL</div></li>
+      <li><div class="yr">Languages</div><div>Korean (native), English (fluent), French (beginner), German (beginner)</div></li>
+    </ul>
+  </div>
+
+  <p class="foot">Last updated December 2026.</p>
+</section>
+
+</main>
+</div>
 </body>
 </html>
