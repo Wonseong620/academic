@@ -8,7 +8,7 @@ A single-page academic homepage for GitHub Pages. Plain HTML with inline CSS, no
 
 ## Live site
 
-https://wonseong620.github.io/academic/
+https://wonseong620.github.io/kim/
 
 Served by GitHub Pages from the `main` branch, folder `/ (root)`. A push to `main` updates the site within a minute or two.
 
