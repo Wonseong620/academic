@@ -279,5 +279,27 @@ main{display:flex;flex-direction:column;gap:64px;min-width:0}
 
 </main>
 </div>
+<script>
+/* Email links copy the address to the clipboard; if copying is blocked, they open the mail app as usual. */
+document.querySelectorAll('a[href^="mailto:"]').forEach(function(a){
+  var addr=a.getAttribute('href').slice(7), label=a.textContent, timer;
+  a.title='Click to copy';
+  a.addEventListener('click',function(e){
+    e.preventDefault();
+    function done(ok){
+      if(!ok){location.href=a.getAttribute('href');return}
+      if(a.classList.contains('btn')){a.style.minWidth=a.offsetWidth+'px';a.style.textAlign='center'}
+      a.textContent='Copied';clearTimeout(timer);
+      timer=setTimeout(function(){a.textContent=label},1500);
+    }
+    function legacy(){
+      try{var t=document.createElement('textarea');t.value=addr;t.style.position='fixed';t.style.opacity='0';
+        document.body.appendChild(t);t.select();var ok=document.execCommand('copy');t.remove();return ok}catch(_){return false}
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(addr).then(function(){done(true)},function(){done(legacy())})}
+    else done(legacy());
+  });
+});
+</script>
 </body>
 </html>
